@@ -1,3 +1,4 @@
+
 let totalVotos = Number(prompt("Digite a quantidade de votos:"));
 
 let candidato1 = 0;
